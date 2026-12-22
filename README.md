@@ -4,7 +4,9 @@ An XGBoost binary classifier that flags fraudulent credit card transactions, tra
 on the Kaggle [Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 dataset and deployed as an interactive demo on Hugging Face Spaces.
 
-**Live demo:** _(link added once deployment is verified)_
+![App screenshot](app-screenshot.png)
+
+**Live demo:** [Try it here] https://huggingface.co/spaces/kritikaaggarwal22/credit-card-fraud-detector
 
 ## Problem
 
